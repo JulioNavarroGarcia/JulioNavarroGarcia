@@ -1,8 +1,10 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003d2b,100:00FF9C&height=190&section=header&text=Julio%20C%C3%A9sar%20Navarro&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=WaWi%20%C2%B7%20Offensive%20Security&descSize=18&descAlignY=58&descAlign=50&animation=fadeIn" width="100%" alt="Julio César Navarro" />
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=720&lines=Julio+C%C3%A9sar+Navarro+Garc%C3%ADa;Pentesting+web+y+Linux;Creador+de+BypassLabs" alt="Julio César Navarro García" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=700&color=00FF9C&center=true&vCenter=true&width=760&lines=%24+whoami+%E2%86%92+julio.navarro;Pentesting+web+%C2%B7+OWASP+Top+10;Escalada+de+privilegios+en+Linux;Docker+%C2%B7+Hardening+%C2%B7+Redes;Creador+de+BypassLabs+%E2%80%94+30+niveles+por+SSH" alt="Pentesting web, Linux, BypassLabs" />
 
-**Estudiante de Ingeniería de Ciberseguridad (UTP) · Pentesting web y Linux · Creador de BypassLabs**
+**Ingeniería de Ciberseguridad · Pentesting web y Linux · Creador de BypassLabs**
 <br>
 *Busco prácticas preprofesionales o mi primer puesto como Pentester Junior · Perú · Remoto o presencial*
 
@@ -20,7 +22,7 @@
 ```console
 ┌──(wawi㉿bysoftolabs)-[~]
 └─$ whoami
-julio.navarro | Ingeniería de Ciberseguridad (UTP) | Perú
+julio.navarro | Ingeniería de Ciberseguridad | Perú
 
 └─$ cat foco.txt
 [+] Pentesting web                 OWASP Top 10, autenticación, sesiones, APIs
@@ -30,7 +32,7 @@ julio.navarro | Ingeniería de Ciberseguridad (UTP) | Perú
 
 ## Sobre mí
 
-Estudiante de Ingeniería de Ciberseguridad en la UTP. Practico pentesting web y escalada de privilegios en Linux en HackTheBox, TryHackMe y PortSwigger Web Security Academy, y también en mi propio homelab.
+Estudiante de Ingeniería de Ciberseguridad. Practico pentesting web y escalada de privilegios en Linux en HackTheBox, TryHackMe y PortSwigger Web Security Academy, y también en mi propio homelab.
 
 Programo backends en Python/FastAPI y administro mis propios servidores Linux, así que entiendo cómo se configuran los sistemas que luego pruebo. Mi proyecto principal es BypassLabs, un wargame público por SSH que diseñé, desplegué y mantengo.
 
@@ -93,24 +95,27 @@ Programo backends en Python/FastAPI y administro mis propios servidores Linux, a
 
 </div>
 
-## Formación y práctica
+## Certificaciones y práctica
 
-| Estado | |
+| Tipo | Detalle |
 |:---|:---|
-| En curso | Ingeniería de Ciberseguridad, Universidad Tecnológica del Perú (UTP) |
 | Próxima meta | **eJPT** (eLearnSecurity Junior Penetration Tester) |
 | Práctica | HackTheBox · TryHackMe · PortSwigger Web Security Academy |
 
 ## Actividad
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JulioNavarroGarcia&bg_color=0d1117&color=c9d1d9&line=00FF9C&point=ffffff&area=true&area_color=00FF9C&hide_border=true" width="100%" alt="Gráfico de actividad" />
+
+<img src="https://streak-stats.demolab.com?user=JulioNavarroGarcia&background=0d1117&border=30363d&ring=00FF9C&fire=00FF9C&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00FF9C&sideLabels=c9d1d9&dates=8b949e&hide_border=true&locale=es" alt="Racha de contribuciones" />
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JulioNavarroGarcia/JulioNavarroGarcia/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JulioNavarroGarcia/JulioNavarroGarcia/output/github-snake.svg" />
+  <img alt="Animación de contribuciones" src="https://raw.githubusercontent.com/JulioNavarroGarcia/JulioNavarroGarcia/output/github-snake-dark.svg" width="100%" />
+</picture>
+
 </div>
 
----
-
-<div align="center">
-
-<sub>Todas mis pruebas son en entornos propios o con autorización · Busco prácticas o un puesto de Pentester Junior · <a href="mailto:wawi.pe25@gmail.com">Escríbeme</a></sub>
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,50:003d2b,100:0d1117&height=110&section=footer" width="100%" alt="" />
