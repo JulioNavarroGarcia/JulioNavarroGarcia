@@ -5,8 +5,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=700&color=00FF9C&center=true&vCenter=true&width=760&lines=%24+whoami+%E2%86%92+julio.navarro;Pentesting+web+%C2%B7+OWASP+Top+10;Escalada+de+privilegios+en+Linux;Docker+%C2%B7+Hardening+%C2%B7+Redes;Creador+de+BypassLabs+%E2%80%94+30+niveles+por+SSH" alt="Pentesting web, Linux, BypassLabs" />
 
 **Ingeniería de Ciberseguridad · Pentesting web y Linux · Creador de BypassLabs**
-<br>
-*Busco prácticas preprofesionales o mi primer puesto como Pentester Junior · Perú · Remoto o presencial*
 
 <br>
 
@@ -111,9 +109,9 @@ Programo backends en Python/FastAPI y administro mis propios servidores Linux, a
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JulioNavarroGarcia/JulioNavarroGarcia/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JulioNavarroGarcia/JulioNavarroGarcia/output/github-snake.svg" />
-  <img alt="Animación de contribuciones" src="https://raw.githubusercontent.com/JulioNavarroGarcia/JulioNavarroGarcia/output/github-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JulioNavarroGarcia/JulioNavarroGarcia/output/github-snake-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JulioNavarroGarcia/JulioNavarroGarcia/output/github-snake.svg?v=2" />
+  <img alt="Animación de contribuciones" src="https://raw.githubusercontent.com/JulioNavarroGarcia/JulioNavarroGarcia/output/github-snake-dark.svg?v=2" width="100%" />
 </picture>
 
 </div>
