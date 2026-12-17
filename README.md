@@ -104,14 +104,14 @@ Programo backends en Python/FastAPI y administro mis propios servidores Linux, a
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=JulioNavarroGarcia&background=0d1117&border=30363d&ring=00FF9C&fire=00FF9C&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00FF9C&sideLabels=c9d1d9&dates=8b949e&hide_border=true&locale=es" alt="Racha de contribuciones" />
+<img src="https://streak-stats.demolab.com?user=JulioNavarroGarcia&background=0d1117&border=30363d&ring=00FF9C&fire=00FF9C&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00FF9C&sideLabels=c9d1d9&dates=8b949e&hide_border=true&locale=es&v=3" alt="Racha de contribuciones" />
 
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JulioNavarroGarcia/JulioNavarroGarcia/output/github-snake-dark.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JulioNavarroGarcia/JulioNavarroGarcia/output/github-snake.svg?v=2" />
-  <img alt="Animación de contribuciones" src="https://raw.githubusercontent.com/JulioNavarroGarcia/JulioNavarroGarcia/output/github-snake-dark.svg?v=2" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JulioNavarroGarcia/JulioNavarroGarcia/output/github-snake-dark.svg?v=3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JulioNavarroGarcia/JulioNavarroGarcia/output/github-snake.svg?v=3" />
+  <img alt="Animación de contribuciones" src="https://raw.githubusercontent.com/JulioNavarroGarcia/JulioNavarroGarcia/output/github-snake-dark.svg?v=3" width="100%" />
 </picture>
 
 </div>
