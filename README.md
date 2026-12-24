@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003d2b,100:00FF9C&height=190&section=header&text=Julio%20C%C3%A9sar%20Navarro&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=WaWi%20%C2%B7%20Offensive%20Security&descSize=18&descAlignY=58&descAlign=50&animation=fadeIn" width="100%" alt="Julio César Navarro" />
+<img src="./assets/matrix.svg" width="100%" alt="Julio César Navarro" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=700&color=00FF9C&center=true&vCenter=true&width=760&lines=%24+whoami+%E2%86%92+julio.navarro;Pentesting+web+%C2%B7+OWASP+Top+10;Escalada+de+privilegios+en+Linux;Docker+%C2%B7+Hardening+%C2%B7+Redes;Creador+de+BypassLabs+%E2%80%94+30+niveles+por+SSH" alt="Pentesting web, Linux, BypassLabs" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=700&color=00FF9C&center=true&vCenter=true&width=760&lines=%24+whoami+%E2%86%92+julio.navarro;Pentesting+web+%C2%B7+OWASP+Top+10;Escalada+de+privilegios+en+Linux;Docker+%C2%B7+Hardening+%C2%B7+Redes;Creador+de+BypassLabs+%E2%80%94+81+niveles+por+SSH" alt="Pentesting web, Linux, BypassLabs" />
 
 **Ingeniería de Ciberseguridad · Pentesting web y Linux · Creador de BypassLabs**
 
@@ -53,7 +53,7 @@ Programo backends en Python/FastAPI y administro mis propios servidores Linux, a
 ### [BypassLabs](https://bypasslabs.org): plataforma de wargames
 > Wargame de seguridad ofensiva por SSH: enumeración, permisos, escalada de privilegios, scripting y malas configuraciones.
 
-- 30 niveles; cada jugador entra a su propio contenedor Docker en un VPS.
+- 81 niveles; cada jugador entra a su propio contenedor Docker en un VPS.
 - Web y API en Cloudflare Workers con base de datos Neon (Postgres); frontend en Astro.
 - Hardening del host, aislamiento entre contenedores y monitoreo de la infraestructura.
 
@@ -116,4 +116,4 @@ Programo backends en Python/FastAPI y administro mis propios servidores Linux, a
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,50:003d2b,100:0d1117&height=110&section=footer" width="100%" alt="" />
+<img src="./assets/matrix-pie.svg" width="100%" alt="" />
